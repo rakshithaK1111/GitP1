@@ -1,3 +1,4 @@
 hello,git
 this is my first git program
 git is a version control system
+command lines are used in git 
